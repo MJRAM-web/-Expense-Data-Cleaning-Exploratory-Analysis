@@ -1,0 +1,3 @@
+Mode: offline HTML fixture
+Records extracted: 3
+CSV saved to: outputs/demo_quotes.csv
