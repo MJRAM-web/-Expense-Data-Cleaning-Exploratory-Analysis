@@ -105,8 +105,8 @@ def convert_file(input_path: str | Path, output_path: str | Path, title: str | N
         "output_file": str(destination),
         "title": document_title,
         "characters_read": len(markdown_text),
-        "headings_found": len(re.findall(r"(?m)^#{1,6}\\s+", markdown_text)),
-        "markdown_links_found": len(re.findall(r"\\[[^\\]]+\\]\\([^)]+\\)", markdown_text)),
+        "headings_found": len(re.findall(r"(?m)^#{1,6}\s+", markdown_text)),
+        "markdown_links_found": len(re.findall(r"\[[^\]]+\]\([^)]+\)", markdown_text)),
         "output_bytes": destination.stat().st_size,
     }
 
