@@ -1,0 +1,20 @@
+date,category,amount,description
+2026-01-01,Food,250.0,Lunch
+2026-01-02,Transport,80.0,Bus fare
+2026-01-03,Shopping,1200.0,Shoes
+2026-01-04,Food,180.0,Breakfast
+2026-01-05,Utilities,950.0,Electricity
+2026-01-06,Food,,Dinner - amount missing
+2026-01-07,,150.0,Category missing
+2026-01-08,Transport,0.0,Zero-cost boundary test
+2026-01-09,Health,600.0,Medicine
+2026-01-10,Shopping,450.0,Household items
+2026-01-11,Food,320.0,Groceries
+2026-01-12,Utilities,-50.0,Invalid negative amount
+2026-01-13,Transport,100.0,Auto fare
+2026-01-14,Food,250.0,Lunch
+2026-01-15,Food,250.0,Lunch
+2026-01-16,Shopping,700.0,Clothing
+2026-01-17,  food  ,210.0,Category whitespace/case test
+,Health,300.0,Missing date
+2026-01-01,Food,250.0,Lunch
