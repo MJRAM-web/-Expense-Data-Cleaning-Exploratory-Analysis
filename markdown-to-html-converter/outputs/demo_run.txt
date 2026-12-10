@@ -1,0 +1,11 @@
+Markdown to HTML conversion successful.
+{
+  "input_file": "sample_data/sample.md",
+  "output_file": "outputs/sample.html",
+  "title": "CODTECH Markdown Converter Sample",
+  "characters_read": 828,
+  "headings_found": 5,
+  "markdown_links_found": 1,
+  "output_bytes": 2564
+}
+Report saved to: outputs/conversion_report.json

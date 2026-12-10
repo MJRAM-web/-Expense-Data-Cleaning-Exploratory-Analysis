@@ -1,0 +1,14 @@
+test_complete_html_contains_title_and_viewport ... ok
+test_convert_file_creates_output_and_metadata ... ok
+test_fenced_code_is_preserved ... ok
+test_heading_and_bold_are_converted ... ok
+test_missing_input_raises_error ... ok
+test_non_markdown_extension_is_rejected ... ok
+test_raw_script_is_escaped ... ok
+test_table_is_converted ... ok
+test_unsafe_javascript_link_is_sanitized ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests
+
+OK
