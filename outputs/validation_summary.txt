@@ -1,0 +1,5 @@
+Validation summary
+==================
+Main script: PASS (exit code 0)
+Unit tests: PASS (6 tests)
+Cases covered: normal cleaning, duplicate removal, missing-value imputation, zero amount boundary, negative amount rejection, all-missing amount fallback, missing required columns, and category totals.
