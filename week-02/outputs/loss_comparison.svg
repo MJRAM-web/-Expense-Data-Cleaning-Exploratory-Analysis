@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+<rect width="800" height="420" fill="white"/>
+<text x="400" y="30" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Gradient Descent: Loss vs Iteration</text>
+<line x1="70" y1="60" x2="70" y2="330" stroke="#222"/><line x1="70" y1="330" x2="740" y2="330" stroke="#222"/>
+<g font-family="Arial" font-size="12" fill="#222">
+<text x="60" y="334" text-anchor="end">0</text><text x="60" y="226" text-anchor="end">90</text><text x="60" y="118" text-anchor="end">180</text><text x="60" y="63" text-anchor="end">225</text>
+<text x="70" y="352" text-anchor="middle">0</text><text x="204" y="352" text-anchor="middle">100</text><text x="338" y="352" text-anchor="middle">200</text><text x="472" y="352" text-anchor="middle">300</text><text x="606" y="352" text-anchor="middle">400</text><text x="740" y="352" text-anchor="middle">500</text>
+<text x="405" y="392" text-anchor="middle">Iteration</text><text x="18" y="200" text-anchor="middle" transform="rotate(-90 18 200)">Mean Squared Error (MSE)</text>
+</g>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="70.0,60.0 71.3,70.6 83.4,148.9 96.8,208.2 110.2,247.8 123.6,274.2 137.0,291.9 170.5,314.4 204.0,322.6 271.0,326.7 338.0,327.2 405.0,327.3 472.0,327.3 539.0,327.3 606.0,327.3 673.0,327.3 740.0,327.3"/>
+<polyline fill="none" stroke="#dc7c1c" stroke-width="2.5" points="70.0,60.0 71.3,156.2 83.4,324.2 96.8,327.3 110.2,327.3 123.6,327.3 137.0,327.3 170.5,327.3 204.0,327.3 271.0,327.3 338.0,327.3 405.0,327.3 472.0,327.3 539.0,327.3 606.0,327.3 673.0,327.3 740.0,327.3"/>
+<g font-family="Arial" font-size="13"><line x1="510" y1="50" x2="540" y2="50" stroke="#2563eb" stroke-width="3"/><text x="548" y="55">Learning rate 0.01</text><line x1="510" y1="72" x2="540" y2="72" stroke="#dc7c1c" stroke-width="3"/><text x="548" y="77">Learning rate 0.1</text></g>
+</svg>

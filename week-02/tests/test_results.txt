@@ -1,0 +1,2 @@
+8 unit tests passed.
+Coverage: eight paired observations; mean and median; population and sample variance; dot product; defined correlation for varying vectors; undefined correlation for constant vector; outlier effect; gradient-descent convergence at both learning rates.

@@ -1,0 +1,42 @@
+WEEK 02 - STUDY-TIME STATISTICS AND GRADIENT DESCENT
+==========================================================
+
+INPUT DATA
+study_hours = [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+quiz_marks  = [42.0, 48.0, 55.0, 62.0, 68.0, 74.0, 81.0, 88.0]
+
+DESCRIPTIVE STATISTICS
+Study hours: mean 2.812500; median 2.750000; population variance 1.558594; sample variance 1.781250; population SD 1.248437; sample SD 1.334635.
+Quiz marks: mean 64.750000; median 65.000000; population variance 225.187500; sample variance 257.357143; population SD 15.006249; sample SD 16.042355.
+
+VECTOR AND PAIRED-DATA CALCULATIONS
+Small vector dot product [1,2,3] dot [4,5,6] = 32.000000
+Paired-data dot product = 1606.000000
+Sample covariance (ddof=1) = 21.303571
+Pearson correlation = 0.994997
+
+GRADIENT DESCENT (500 ITERATIONS)
+Learning rate 0.01 final MSE = 2.24749411
+Learning rate 0.1 final MSE = 2.24749373
+At iteration 10: lr 0.01 loss 151.084019; lr 0.1 loss 4.817817.
+At iteration 50: lr 0.01 loss 31.813698; lr 0.1 loss 2.247494.
+At iteration 500: both losses are approximately 2.247494.
+
+OUTLIER TEST (5.0 replaced by 25.0)
+Mean: original 2.812500; with outlier 5.312500.
+Median: original 2.750000; with outlier 2.750000.
+Population variance: original 1.558594; with outlier 56.246094.
+
+CONSTANT-VECTOR TEST
+Population standard deviation = 0.000000
+Correlation with quiz marks = None (undefined because standard deviation is zero).
+
+OBSERVATIONS
+- The paired lists show a strong positive association in this synthetic sample.
+- Correlation indicates association; it does not establish causation.
+- Learning rate 0.1 reduces loss much faster initially; both rates converge to nearly the same final loss.
+- The outlier substantially increases the mean and variance while the median remains unchanged.
+- Population variance uses ddof=0 (divide by n); sample variance uses ddof=1 (divide by n-1).
+
+DATA PROVENANCE
+Self-created synthetic eight-observation example; no external or personal data used.
