@@ -6,6 +6,6 @@ Markdown to HTML conversion successful.
   "characters_read": 828,
   "headings_found": 5,
   "markdown_links_found": 1,
-  "output_bytes": 2564
+  "output_bytes": 2099
 }
 Report saved to: outputs/conversion_report.json
