@@ -1,1 +1,3 @@
-pandas\nnumpy\nmatplotlib\n
+pandas
+numpy
+matplotlib
