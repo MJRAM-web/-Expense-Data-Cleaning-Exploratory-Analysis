@@ -1,0 +1,7 @@
+BATCH CONVERSION
+Processed 8 rows.
+
+SINGLE CONVERSIONS
+5 km = 5000 m
+100 C = 212 F
+2500 g = 2.5 kg

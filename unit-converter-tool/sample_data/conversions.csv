@@ -1,0 +1,9 @@
+value,category,from_unit,to_unit
+5,length,km,m
+2500,mass,g,kg
+100,temperature,C,F
+72,speed,mph,km/h
+2,volume,L,mL
+90,time,min,h
+-40,temperature,C,F
+-273.16,temperature,C,K

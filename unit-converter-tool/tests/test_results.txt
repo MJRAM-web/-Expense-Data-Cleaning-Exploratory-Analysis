@@ -1,0 +1,15 @@
+test_absolute_zero ... ok
+test_batch_csv_and_row_error ... ok
+test_below_absolute_zero_rejected ... ok
+test_length_km_to_m ... ok
+test_mass_g_to_kg ... ok
+test_negative_forty_boundary ... ok
+test_non_finite_value_rejected ... ok
+test_same_unit_conversion ... ok
+test_speed_mph_to_kmh ... ok
+test_temperature_c_to_f ... ok
+test_units_can_be_listed ... ok
+test_unsupported_unit_rejected ... ok
+
+Ran 12 tests
+OK

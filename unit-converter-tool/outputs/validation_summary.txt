@@ -1,0 +1,3 @@
+Batch demonstration: PASS
+Unit tests: PASS (12 tests)
+Boundary checks: absolute zero, below absolute zero, same-unit conversion, non-finite input.
