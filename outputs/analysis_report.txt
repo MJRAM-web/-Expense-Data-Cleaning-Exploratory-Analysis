@@ -1,0 +1,29 @@
+EXPENSE DATA CLEANING & EXPLORATORY ANALYSIS
+====================================================
+Original record count: 19
+Cleaned record count: 17
+Exact duplicate rows removed: 1
+Negative-amount rows removed: 1
+Missing amounts imputed: 1
+Missing categories filled: 1
+
+CATEGORY-WISE TOTALS
+     category  total_expense
+     Shopping         2350.0
+         Food         1710.0
+    Utilities          950.0
+       Health          900.0
+    Transport          180.0
+Uncategorized          150.0
+
+Overall expense total: ₹6240.00
+Average expense: ₹367.06
+Median expense: ₹250.00
+
+OBSERVATIONS
+- Exact duplicate records are removed to avoid double counting.
+- Missing amounts are replaced with the median of valid amounts.
+- Missing categories are labelled 'Uncategorized'.
+- Negative amounts are excluded as invalid under this fictional dataset's rules.
+- A zero-amount record is retained as a valid boundary case.
+- Category totals describe this synthetic sample only; they do not represent real spending.
