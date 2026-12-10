@@ -1,0 +1,12 @@
+test_csv_writes_header_and_rows ... ok
+test_incomplete_card_is_skipped ... ok
+test_missing_next_page_returns_none ... ok
+test_parse_three_quotes_and_fields ... ok
+test_relative_next_page_is_resolved ... ok
+test_two_page_scrape_uses_pagination ... ok
+test_zero_pages_rejected ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests
+
+OK
