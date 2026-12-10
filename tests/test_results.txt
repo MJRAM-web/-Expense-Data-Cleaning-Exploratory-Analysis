@@ -1,0 +1,11 @@
+test_all_amounts_missing_uses_zero_fallback ... ok
+test_boundary_zero_amount_is_retained ... ok
+test_category_totals ... ok
+test_missing_required_column_raises_error ... ok
+test_negative_amount_is_removed ... ok
+test_normal_case_removes_duplicate_and_fills_missing ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests
+
+OK
