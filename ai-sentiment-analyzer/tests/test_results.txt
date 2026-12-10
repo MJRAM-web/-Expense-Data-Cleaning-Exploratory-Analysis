@@ -1,0 +1,12 @@
+test_bad_label_is_rejected ... ok
+test_dataset_has_at_least_two_rows_per_class ... ok
+test_dataset_has_three_classes ... ok
+test_empty_review_is_rejected ... ok
+test_metrics_and_charts_are_created ... ok
+test_prediction_returns_valid_label ... ok
+test_probabilities_are_between_zero_and-one ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests
+
+OK

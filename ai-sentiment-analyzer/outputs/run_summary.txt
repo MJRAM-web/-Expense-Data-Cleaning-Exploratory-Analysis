@@ -1,0 +1,7 @@
+Dataset rows: 360 (120 per sentiment class)
+Training rows: 270
+Held-out test rows: 90
+Held-out accuracy: 0.9889
+Classifier: TF-IDF unigram/bigram features + Logistic Regression
+Tests: 7 passed
+Data: synthetic and templated; score is demonstration-only.

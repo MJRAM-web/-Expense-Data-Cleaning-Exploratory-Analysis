@@ -1,0 +1,8 @@
+Held-out accuracy: 0.9889
+
+Sample predictions:
+I absolutely love the quality and friendly service. -> positive
+The product is broken and I am very disappointed. -> negative
+The item arrived today and works as described. -> positive
+
+Observation: the third review could reasonably be neutral, but the model predicts positive. This is a useful example of training-data limitations.

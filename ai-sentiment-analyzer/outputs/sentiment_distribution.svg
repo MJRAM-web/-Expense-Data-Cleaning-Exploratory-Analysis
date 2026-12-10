@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+<rect width="760" height="420" fill="#ffffff"/><text x="380" y="38" text-anchor="middle" font-size="24" font-family="Arial" fill="#202124">Training Dataset – Sentiment Distribution</text>
+<line x1="110" y1="340" x2="690" y2="340" stroke="#555"/><line x1="110" y1="80" x2="110" y2="340" stroke="#555"/>
+<text x="36" y="210" transform="rotate(-90 36 210)" text-anchor="middle" font-size="16" font-family="Arial">Number of reviews</text>
+<rect x="190" y="110" width="100" height="230" fill="#dc6b6b"/><rect x="360" y="110" width="100" height="230" fill="#e0b45f"/><rect x="530" y="110" width="100" height="230" fill="#68a57b"/>
+<g font-family="Arial" font-size="18" fill="#202124" text-anchor="middle"><text x="240" y="100">120</text><text x="410" y="100">120</text><text x="580" y="100">120</text><text x="240" y="370">Negative</text><text x="410" y="370">Neutral</text><text x="580" y="370">Positive</text></g>
+</svg>

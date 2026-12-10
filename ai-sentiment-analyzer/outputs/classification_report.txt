@@ -1,0 +1,13 @@
+Held-out accuracy: 0.9889
+
+              precision    recall  f1-score   support
+
+    negative       0.97      1.00      0.98        30
+     neutral       1.00      1.00      1.00        30
+    positive       1.00      0.97      0.98        30
+
+    accuracy                           0.99        90
+   macro avg       0.99      0.99      0.99        90
+weighted avg       0.99      0.99      0.99        90
+
+Caution: the dataset is synthetic and templated. This score is for demonstration only and is not evidence of real-world generalization.

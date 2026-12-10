@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500">
+<rect width="760" height="500" fill="#fff"/><text x="380" y="40" text-anchor="middle" font-size="24" font-family="Arial" fill="#202124">Sentiment Classifier – Confusion Matrix</text>
+<text x="380" y="470" text-anchor="middle" font-size="16" font-family="Arial">Predicted label</text><text x="40" y="260" transform="rotate(-90 40 260)" text-anchor="middle" font-size="16" font-family="Arial">Actual label</text>
+<g font-family="Arial" font-size="15" fill="#202124" text-anchor="middle"><text x="275" y="95">Negative</text><text x="410" y="95">Neutral</text><text x="545" y="95">Positive</text><text x="125" y="175">Negative</text><text x="125" y="290">Neutral</text><text x="125" y="405">Positive</text></g>
+<g stroke="#fff" stroke-width="3"><rect x="210" y="110" width="130" height="110" fill="#2f6fae"/><rect x="345" y="110" width="130" height="110" fill="#edf3f8"/><rect x="480" y="110" width="130" height="110" fill="#edf3f8"/>
+<rect x="210" y="225" width="130" height="110" fill="#edf3f8"/><rect x="345" y="225" width="130" height="110" fill="#2f6fae"/><rect x="480" y="225" width="130" height="110" fill="#edf3f8"/>
+<rect x="210" y="340" width="130" height="110" fill="#b7d0e5"/><rect x="345" y="340" width="130" height="110" fill="#edf3f8"/><rect x="480" y="340" width="130" height="110" fill="#2f6fae"/></g>
+<g font-family="Arial" font-size="24" text-anchor="middle" fill="#fff"><text x="275" y="175">30</text><text x="410" y="290">30</text><text x="545" y="405">29</text></g><text x="275" y="405" text-anchor="middle" font-size="24" font-family="Arial" fill="#202124">1</text>
+</svg>

@@ -1,0 +1,361 @@
+review,sentiment
+"I love this product; it is excellent.",positive
+"Overall, a smooth app that I recommend.",positive
+"My experience with the service was excellent.",positive
+"Using this course has been genuinely smooth.",positive
+"I think the movie is excellent and its performance is beautifully.",positive
+"The website is smooth and works perfectly.",positive
+"The delivery delivered an excellent experience.",positive
+"This purchase feels smooth; I would recommend it.",positive
+"I love this camera; it is excellent.",positive
+"Overall, a smooth device that I recommend.",positive
+"My experience with the hotel was excellent.",positive
+"Using this restaurant has been genuinely smooth.",positive
+"Overall, a wonderful product that I like.",positive
+"My experience with the app was brilliant.",positive
+"Using this service has been genuinely wonderful.",positive
+"I think the course is brilliant and its performance is smoothly.",positive
+"The movie is wonderful and works beautifully.",positive
+"The website delivered an brilliant experience.",positive
+"This delivery feels wonderful; I would like it.",positive
+"I admire this purchase; it is brilliant.",positive
+"Overall, a wonderful camera that I like.",positive
+"My experience with the device was brilliant.",positive
+"Using this hotel has been genuinely wonderful.",positive
+"I think the restaurant is brilliant and its performance is beautifully.",positive
+"My experience with the product was fantastic.",positive
+"Using this app has been genuinely satisfying.",positive
+"I think the service is fantastic and its performance is consistently.",positive
+"The course is satisfying and works smoothly.",positive
+"The movie delivered an fantastic experience.",positive
+"This website feels satisfying; I would appreciate it.",positive
+"I enjoy this delivery; it is fantastic.",positive
+"Overall, a satisfying purchase that I appreciate.",positive
+"My experience with the camera was fantastic.",positive
+"Using this device has been genuinely satisfying.",positive
+"I think the hotel is fantastic and its performance is smoothly.",positive
+"The restaurant is satisfying and works beautifully.",positive
+"Using this product has been genuinely reliable.",positive
+"I think the app is amazing and its performance is quickly.",positive
+"The service is reliable and works consistently.",positive
+"The course delivered an amazing experience.",positive
+"This movie feels reliable; I would recommend it.",positive
+"I love this website; it is amazing.",positive
+"Overall, a reliable delivery that I recommend.",positive
+"My experience with the purchase was amazing.",positive
+"Using this camera has been genuinely reliable.",positive
+"I think the device is amazing and its performance is consistently.",positive
+"The hotel is reliable and works smoothly.",positive
+"The restaurant delivered an amazing experience.",positive
+"I think the product is impressive and its performance is perfectly.",positive
+"The app is enjoyable and works quickly.",positive
+"The service delivered an impressive experience.",positive
+"This course feels enjoyable; I would like it.",positive
+"I admire this movie; it is impressive.",positive
+"Overall, a enjoyable website that I like.",positive
+"My experience with the delivery was impressive.",positive
+"Using this purchase has been genuinely enjoyable.",positive
+"I think the camera is impressive and its performance is quickly.",positive
+"The device is enjoyable and works consistently.",positive
+"The hotel delivered an impressive experience.",positive
+"This restaurant feels enjoyable; I would enjoy it.",positive
+"The product is delightful and works smoothly.",positive
+"The app delivered an outstanding experience.",positive
+"This service feels delightful; I would appreciate it.",positive
+"I enjoy this course; it is outstanding.",positive
+"Overall, a delightful movie that I appreciate.",positive
+"My experience with the website was outstanding.",positive
+"Using this delivery has been genuinely delightful.",positive
+"I think the purchase is outstanding and its performance is perfectly.",positive
+"The camera is delightful and works quickly.",positive
+"The device delivered an outstanding experience.",positive
+"This hotel feels delightful; I would love it.",positive
+"I recommend this restaurant; it is outstanding.",positive
+"The product delivered an helpful experience.",positive
+"This app feels pleasant; I would recommend it.",positive
+"I love this service; it is helpful.",positive
+"Overall, a pleasant course that I recommend.",positive
+"My experience with the movie was helpful.",positive
+"Using this website has been genuinely pleasant.",positive
+"I think the delivery is helpful and its performance is beautifully.",positive
+"The purchase is pleasant and works perfectly.",positive
+"The camera delivered an helpful experience.",positive
+"This device feels pleasant; I would admire it.",positive
+"I like this hotel; it is helpful.",positive
+"Overall, a pleasant restaurant that I admire.",positive
+"This product feels smooth; I would like it.",positive
+"I admire this app; it is excellent.",positive
+"Overall, a smooth service that I like.",positive
+"My experience with the course was excellent.",positive
+"Using this movie has been genuinely smooth.",positive
+"I think the website is excellent and its performance is smoothly.",positive
+"The delivery is smooth and works consistently.",positive
+"The purchase delivered an excellent experience.",positive
+"This camera feels smooth; I would enjoy it.",positive
+"I appreciate this device; it is excellent.",positive
+"Overall, a smooth hotel that I enjoy.",positive
+"My experience with the restaurant was excellent.",positive
+"I enjoy this product; it is brilliant.",positive
+"Overall, a wonderful app that I appreciate.",positive
+"My experience with the service was brilliant.",positive
+"Using this course has been genuinely wonderful.",positive
+"I think the movie is brilliant and its performance is perfectly.",positive
+"The website is wonderful and works quickly.",positive
+"The delivery delivered an brilliant experience.",positive
+"This purchase feels wonderful; I would love it.",positive
+"I recommend this camera; it is brilliant.",positive
+"Overall, a wonderful device that I love.",positive
+"My experience with the hotel was brilliant.",positive
+"Using this restaurant has been genuinely wonderful.",positive
+"Overall, a satisfying product that I recommend.",positive
+"My experience with the app was fantastic.",positive
+"Using this service has been genuinely satisfying.",positive
+"I think the course is fantastic and its performance is beautifully.",positive
+"The movie is satisfying and works perfectly.",positive
+"The website delivered an fantastic experience.",positive
+"This delivery feels satisfying; I would admire it.",positive
+"I like this purchase; it is fantastic.",positive
+"Overall, a satisfying camera that I admire.",positive
+"My experience with the device was fantastic.",positive
+"Using this hotel has been genuinely satisfying.",positive
+"I think the restaurant is fantastic and its performance is consistently.",positive
+"I hate this product; it is awful.",negative
+"Overall, a broken app that I criticize.",negative
+"My experience with the service was awful.",negative
+"Using this course has been genuinely broken.",negative
+"I think the movie is awful and its performance is unreliably.",negative
+"The website is broken and works badly.",negative
+"The delivery delivered a awful experience.",negative
+"This purchase feels broken; I would criticize it.",negative
+"I hate this camera; it is awful.",negative
+"Overall, a broken device that I criticize.",negative
+"My experience with the hotel was awful.",negative
+"Using this restaurant has been genuinely broken.",negative
+"Overall, a terrible product that I dislike.",negative
+"My experience with the app was horrible.",negative
+"Using this service has been genuinely terrible.",negative
+"I think the course is horrible and its performance is poorly.",negative
+"The movie is terrible and works unreliably.",negative
+"The website delivered a horrible experience.",negative
+"This delivery feels terrible; I would dislike it.",negative
+"I avoid this purchase; it is horrible.",negative
+"Overall, a terrible camera that I dislike.",negative
+"My experience with the device was horrible.",negative
+"Using this hotel has been genuinely terrible.",negative
+"I think the restaurant is horrible and its performance is unreliably.",negative
+"My experience with the product was poor.",negative
+"Using this app has been genuinely annoying.",negative
+"I think the service is poor and its performance is awkwardly.",negative
+"The course is annoying and works poorly.",negative
+"The movie delivered a poor experience.",negative
+"This website feels annoying; I would detest it.",negative
+"I regret this delivery; it is poor.",negative
+"Overall, a annoying purchase that I detest.",negative
+"My experience with the camera was poor.",negative
+"Using this device has been genuinely annoying.",negative
+"I think the hotel is poor and its performance is poorly.",negative
+"The restaurant is annoying and works unreliably.",negative
+"Using this product has been genuinely unreliable.",negative
+"I think the app is dreadful and its performance is slowly.",negative
+"The service is unreliable and works awkwardly.",negative
+"The course delivered a dreadful experience.",negative
+"This movie feels unreliable; I would criticize it.",negative
+"I hate this website; it is dreadful.",negative
+"Overall, a unreliable delivery that I criticize.",negative
+"My experience with the purchase was dreadful.",negative
+"Using this camera has been genuinely unreliable.",negative
+"I think the device is dreadful and its performance is awkwardly.",negative
+"The hotel is unreliable and works poorly.",negative
+"The restaurant delivered a dreadful experience.",negative
+"I think the product is disappointing and its performance is badly.",negative
+"The app is unpleasant and works slowly.",negative
+"The service delivered a disappointing experience.",negative
+"This course feels unpleasant; I would dislike it.",negative
+"I avoid this movie; it is disappointing.",negative
+"Overall, a unpleasant website that I dislike.",negative
+"My experience with the delivery was disappointing.",negative
+"Using this purchase has been genuinely unpleasant.",negative
+"I think the camera is disappointing and its performance is slowly.",negative
+"The device is unpleasant and works awkwardly.",negative
+"The hotel delivered a disappointing experience.",negative
+"This restaurant feels unpleasant; I would regret it.",negative
+"The product is frustrating and works poorly.",negative
+"The app delivered a defective experience.",negative
+"This service feels frustrating; I would detest it.",negative
+"I regret this course; it is defective.",negative
+"Overall, a frustrating movie that I detest.",negative
+"My experience with the website was defective.",negative
+"Using this delivery has been genuinely frustrating.",negative
+"I think the purchase is defective and its performance is badly.",negative
+"The camera is frustrating and works slowly.",negative
+"The device delivered a defective experience.",negative
+"This hotel feels frustrating; I would hate it.",negative
+"I criticize this restaurant; it is defective.",negative
+"The product delivered a useless experience.",negative
+"This app feels irritating; I would criticize it.",negative
+"I hate this service; it is useless.",negative
+"Overall, a irritating course that I criticize.",negative
+"My experience with the movie was useless.",negative
+"Using this website has been genuinely irritating.",negative
+"I think the delivery is useless and its performance is unreliably.",negative
+"The purchase is irritating and works badly.",negative
+"The camera delivered a useless experience.",negative
+"This device feels irritating; I would avoid it.",negative
+"I dislike this hotel; it is useless.",negative
+"Overall, a irritating restaurant that I avoid.",negative
+"This product feels broken; I would dislike it.",negative
+"I avoid this app; it is awful.",negative
+"Overall, a broken service that I dislike.",negative
+"My experience with the course was awful.",negative
+"Using this movie has been genuinely broken.",negative
+"I think the website is awful and its performance is poorly.",negative
+"The delivery is broken and works awkwardly.",negative
+"The purchase delivered a awful experience.",negative
+"This camera feels broken; I would regret it.",negative
+"I detest this device; it is awful.",negative
+"Overall, a broken hotel that I regret.",negative
+"My experience with the restaurant was awful.",negative
+"I regret this product; it is horrible.",negative
+"Overall, a terrible app that I detest.",negative
+"My experience with the service was horrible.",negative
+"Using this course has been genuinely terrible.",negative
+"I think the movie is horrible and its performance is badly.",negative
+"The website is terrible and works slowly.",negative
+"The delivery delivered a horrible experience.",negative
+"This purchase feels terrible; I would hate it.",negative
+"I criticize this camera; it is horrible.",negative
+"Overall, a terrible device that I hate.",negative
+"My experience with the hotel was horrible.",negative
+"Using this restaurant has been genuinely terrible.",negative
+"Overall, a annoying product that I criticize.",negative
+"My experience with the app was poor.",negative
+"Using this service has been genuinely annoying.",negative
+"I think the course is poor and its performance is unreliably.",negative
+"The movie is annoying and works badly.",negative
+"The website delivered a poor experience.",negative
+"This delivery feels annoying; I would avoid it.",negative
+"I dislike this purchase; it is poor.",negative
+"Overall, a annoying camera that I avoid.",negative
+"My experience with the device was poor.",negative
+"Using this hotel has been genuinely annoying.",negative
+"I think the restaurant is poor and its performance is awkwardly.",negative
+"The product is average and its performance is typical.",neutral
+"The app provides a predictable experience with basic results.",neutral
+"This service has a average design and regular features.",neutral
+"The course has predictable performance for regular use.",neutral
+"The movie works at a average level.",neutral
+"My experience with the website was predictable.",neutral
+"I would describe this delivery as average.",neutral
+"Overall, the purchase is predictable; the result is routine.",neutral
+"The camera is average and its performance is ordinary.",neutral
+"The device provides a predictable experience with unchanged results.",neutral
+"This hotel has a average design and usual features.",neutral
+"The restaurant has predictable performance for regular use.",neutral
+"The product provides a ordinary experience with predictable results.",neutral
+"This app has a basic design and adequate features.",neutral
+"The service has ordinary performance for regular use.",neutral
+"The course works at a basic level.",neutral
+"My experience with the movie was ordinary.",neutral
+"I would describe this website as basic.",neutral
+"Overall, the delivery is ordinary; the result is common.",neutral
+"The purchase is basic and its performance is average.",neutral
+"The camera provides a ordinary experience with moderate results.",neutral
+"This device has a basic design and routine features.",neutral
+"The hotel has ordinary performance for regular use.",neutral
+"The restaurant works at a basic level.",neutral
+"This product has a standard design and usual features.",neutral
+"The app has common performance for regular use.",neutral
+"The service works at a standard level.",neutral
+"My experience with the course was common.",neutral
+"I would describe this movie as standard.",neutral
+"Overall, the website is common; the result is basic.",neutral
+"The delivery is standard and its performance is regular.",neutral
+"The purchase provides a common experience with acceptable results.",neutral
+"This camera has a standard design and common features.",neutral
+"The device has common performance for regular use.",neutral
+"The hotel works at a standard level.",neutral
+"My experience with the restaurant was common.",neutral
+"The product has typical performance for regular use.",neutral
+"The app works at a routine level.",neutral
+"My experience with the service was typical.",neutral
+"I would describe this course as routine.",neutral
+"Overall, the movie is typical; the result is predictable.",neutral
+"The website is routine and its performance is adequate.",neutral
+"The delivery provides a typical experience with typical results.",neutral
+"This purchase has a routine design and basic features.",neutral
+"The camera has typical performance for regular use.",neutral
+"The device works at a routine level.",neutral
+"My experience with the hotel was typical.",neutral
+"I would describe this restaurant as routine.",neutral
+"The product works at a acceptable level.",neutral
+"My experience with the app was usual.",neutral
+"I would describe this service as acceptable.",neutral
+"Overall, the course is usual; the result is unchanged.",neutral
+"The movie is acceptable and its performance is usual.",neutral
+"The website provides a usual experience with standard results.",neutral
+"This delivery has a acceptable design and predictable features.",neutral
+"The purchase has usual performance for regular use.",neutral
+"The camera works at a acceptable level.",neutral
+"My experience with the device was usual.",neutral
+"I would describe this hotel as acceptable.",neutral
+"Overall, the restaurant is usual; the result is acceptable.",neutral
+"My experience with the product was moderate.",neutral
+"I would describe this app as adequate.",neutral
+"Overall, the service is moderate; the result is moderate.",neutral
+"The course is adequate and its performance is routine.",neutral
+"The movie provides a moderate experience with ordinary results.",neutral
+"This website has a adequate design and unchanged features.",neutral
+"The delivery has moderate performance for regular use.",neutral
+"The purchase works at a adequate level.",neutral
+"My experience with the camera was moderate.",neutral
+"I would describe this device as adequate.",neutral
+"Overall, the hotel is moderate; the result is typical.",neutral
+"The restaurant is adequate and its performance is basic.",neutral
+"I would describe this product as unchanged.",neutral
+"Overall, the app is regular; the result is acceptable.",neutral
+"The service is unchanged and its performance is common.",neutral
+"The course provides a regular experience with average results.",neutral
+"This movie has a unchanged design and moderate features.",neutral
+"The website has regular performance for regular use.",neutral
+"The delivery works at a unchanged level.",neutral
+"My experience with the purchase was regular.",neutral
+"I would describe this camera as unchanged.",neutral
+"Overall, the device is regular; the result is standard.",neutral
+"The hotel is unchanged and its performance is predictable.",neutral
+"The restaurant provides a regular experience with adequate results.",neutral
+"Overall, the product is predictable; the result is typical.",neutral
+"The app is average and its performance is basic.",neutral
+"The service provides a predictable experience with regular results.",neutral
+"This course has a average design and acceptable features.",neutral
+"The movie has predictable performance for regular use.",neutral
+"The website works at a average level.",neutral
+"My experience with the delivery was predictable.",neutral
+"I would describe this purchase as average.",neutral
+"Overall, the camera is predictable; the result is ordinary.",neutral
+"The device is average and its performance is unchanged.",neutral
+"The hotel provides a predictable experience with usual results.",neutral
+"This restaurant has a average design and standard features.",neutral
+"The product is basic and its performance is predictable.",neutral
+"The app provides a ordinary experience with adequate results.",neutral
+"This service has a basic design and typical features.",neutral
+"The course has ordinary performance for regular use.",neutral
+"The movie works at a basic level.",neutral
+"My experience with the website was ordinary.",neutral
+"I would describe this delivery as basic.",neutral
+"Overall, the purchase is ordinary; the result is average.",neutral
+"The camera is basic and its performance is moderate.",neutral
+"The device provides a ordinary experience with routine results.",neutral
+"This hotel has a basic design and ordinary features.",neutral
+"The restaurant has ordinary performance for regular use.",neutral
+"The product provides a common experience with usual results.",neutral
+"This app has a standard design and standard features.",neutral
+"The service has common performance for regular use.",neutral
+"The course works at a standard level.",neutral
+"My experience with the movie was common.",neutral
+"I would describe this website as standard.",neutral
+"Overall, the delivery is common; the result is regular.",neutral
+"The purchase is standard and its performance is acceptable.",neutral
+"The camera provides a common experience with common results.",neutral
+"This device has a standard design and average features.",neutral
+"The hotel has common performance for regular use.",neutral
+"The restaurant works at a standard level.",neutral
