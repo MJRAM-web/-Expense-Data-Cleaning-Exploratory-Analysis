@@ -7,7 +7,7 @@ A reproducible mini-lab comparing supervised classification and regression model
 Python 3.10+ recommended. From the repository root:
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install -r week-03/requirements.txt
 python week-03/run_all.py
 ```
 
