@@ -1,0 +1,10 @@
+Week 03 boundary test results
+=============================
+test_empty_input: PASS
+test_single_item: PASS
+test_zero_and_negative_values: PASS
+test_duplicate_rows_are_accepted: PASS
+test_mismatched_lengths: PASS
+test_non_finite_value: PASS
+
+Total: 6 tests; Passed: 6; Failed: 0
