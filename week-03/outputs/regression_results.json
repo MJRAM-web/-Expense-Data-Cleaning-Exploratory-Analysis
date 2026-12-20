@@ -1,0 +1,19 @@
+{
+  "dataset": "self-created synthetic numeric dataset",
+  "n_samples": 120,
+  "feature": "x (one numeric predictor)",
+  "target": "y (continuous numeric response)",
+  "generation": "y = 4 + 2.2*x + 1.7*x^2 + Gaussian noise (seed=42)",
+  "split": {
+    "development_train_validation": "75/25 of 80% development subset",
+    "held_out_test": 0.2,
+    "random_state": 42
+  },
+  "validation_comparison": [
+    {"model": "Dummy mean baseline", "mae": 5.103451919413861, "rmse": 5.82374731901111, "r2": -0.06677785990418394},
+    {"model": "Linear Regression", "mae": 3.6210233803372796, "rmse": 4.0294815587949095, "r2": 0.4892983138956237},
+    {"model": "Polynomial degree 2", "mae": 1.0481913867921697, "rmse": 1.3153839035730406, "r2": 0.9455780633095549}
+  ],
+  "selected_model": "Polynomial degree 2",
+  "held_out_test": {"mae": 0.954166301197873, "rmse": 1.173354882459672, "r2": 0.936706946337592}
+}
