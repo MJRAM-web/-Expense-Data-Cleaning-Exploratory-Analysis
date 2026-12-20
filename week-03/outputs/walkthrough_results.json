@@ -1,0 +1,10 @@
+{
+  "provenance": "self-created fictional walkthrough values embedded in code",
+  "feature": "study_hours",
+  "target": "quiz_score",
+  "intercept": 34.666666666666664,
+  "coefficient": 7.428571428571429,
+  "training_mae": 0.4126984126984124,
+  "example_prediction_for_7_hours": 86.66666666666666,
+  "observation": "The predicted quiz score rises with study hours in this tiny illustrative sample; this association is fictional and is not evidence of causation."
+}
